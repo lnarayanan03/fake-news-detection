@@ -1,0 +1,25 @@
+# Backend API
+fastapi
+uvicorn
+
+# Frontend UI
+streamlit
+
+# ML and Deep Learning
+torch
+scikit-learn
+pandas
+numpy
+
+# NLP / LLaMA explanation
+transformers
+sentencepiece
+
+# Wikipedia evidence retrieval
+requests
+beautifulsoup4
+urllib3
+
+# Utility
+pydantic
+matplotlib

@@ -1,0 +1,18 @@
+# Jupyter notebook checkpoints and metadata
+.ipynb_checkpoints/
+# Python cache/compiled files
+__pycache__/
+*.py[cod]              # catches .pyc, .pyo, etc.
+*$py.class
+# Operating system files
+.DS_Store              # macOS Finder metadata
+# Virtual environment / environment files
+.env
+.venv/
+env/
+# PyTorch/Hugging Face model weights or large data files
+*.pth
+*.pt
+*.h5
+*.ckpt
+# (Add any other file patterns that are large or should remain private)
