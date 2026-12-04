@@ -135,3 +135,11 @@ pip install -r requirements.txt
 
 * Model files (`.pt`) and large datasets are excluded from version control
 * The repository will be made public after grading is complete
+
+## Datasets
+
+The datasets are not stored in this repo (they are public). Download them into `datasets/`:
+
+- `datasets/liar/`: LIAR (train/valid/test .tsv), https://www.cs.ucsb.edu/~william/data/liar_dataset.zip
+- `datasets/fnn/`: FakeNewsNet CSVs (politifact_/gossipcop_ fake/real), https://github.com/KaiDMML/FakeNewsNet/tree/master/dataset
+- `datasets/fever/`: FEVER (train.jsonl, shared_task_dev.jsonl, shared_task_test.jsonl), https://fever.ai/dataset/fever.html

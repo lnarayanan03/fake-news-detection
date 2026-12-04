@@ -16,3 +16,5 @@ env/
 *.h5
 *.ckpt
 # (Add any other file patterns that are large or should remain private)
+
+datasets/
